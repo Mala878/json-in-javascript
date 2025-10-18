@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>js async and await</h2>
+    <h3 id="result"></h3>
+    <script>
+        async function add(a,b) {
+let response=await a+b
+     display(response)   }
+     function display(sum){
+        document.getElementById("result").innerHTML=sum
+     }
+     add(234345672,2356789075444)
+        
+    </script>
+</body>
+</html>
